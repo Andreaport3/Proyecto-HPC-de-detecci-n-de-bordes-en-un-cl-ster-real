@@ -1,0 +1,160 @@
+[pod/kind-lpt-p2-r3-15-2gp7b/detector] Índice de tarea asignado: 15
+[pod/kind-lpt-p2-r3-15-2gp7b/detector]   imagen_047.png: 0.061518 segundos
+[pod/kind-lpt-p2-r3-15-2gp7b/detector]   imagen_060.png: 0.027565 segundos
+[pod/kind-lpt-p2-r3-15-2gp7b/detector]   imagen_017.png: 0.020825 segundos
+[pod/kind-lpt-p2-r3-15-2gp7b/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t15.csv
+[pod/kind-lpt-p2-r3-15-2gp7b/detector] 
+[pod/kind-lpt-p2-r3-15-2gp7b/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-15-2gp7b/detector] Imágenes procesadas: 3
+[pod/kind-lpt-p2-r3-15-2gp7b/detector] Tiempo total: 0.111593 segundos
+[pod/kind-lpt-p2-r3-15-2gp7b/detector] Tiempo promedio por imagen: 0.036636 segundos
+[pod/kind-lpt-p2-r3-6-jpk82/detector]   imagen_007.png: 0.055629 segundos
+[pod/kind-lpt-p2-r3-6-jpk82/detector]   imagen_028.png: 0.026844 segundos
+[pod/kind-lpt-p2-r3-6-jpk82/detector]   imagen_002.png: 0.018533 segundos
+[pod/kind-lpt-p2-r3-6-jpk82/detector]   imagen_053.png: 0.022282 segundos
+[pod/kind-lpt-p2-r3-6-jpk82/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t6.csv
+[pod/kind-lpt-p2-r3-6-jpk82/detector] 
+[pod/kind-lpt-p2-r3-6-jpk82/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-6-jpk82/detector] Imágenes procesadas: 4
+[pod/kind-lpt-p2-r3-6-jpk82/detector] Tiempo total: 0.124670 segundos
+[pod/kind-lpt-p2-r3-6-jpk82/detector] Tiempo promedio por imagen: 0.030822 segundos
+[pod/kind-lpt-p2-r3-0-wlkzh/detector]   imagen_036.png: 0.025654 segundos
+[pod/kind-lpt-p2-r3-0-wlkzh/detector]   imagen_058.png: 0.024940 segundos
+[pod/kind-lpt-p2-r3-0-wlkzh/detector]   imagen_050.png: 0.019974 segundos
+[pod/kind-lpt-p2-r3-0-wlkzh/detector]   imagen_021.png: 0.032008 segundos
+[pod/kind-lpt-p2-r3-0-wlkzh/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t0.csv
+[pod/kind-lpt-p2-r3-0-wlkzh/detector] 
+[pod/kind-lpt-p2-r3-0-wlkzh/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-0-wlkzh/detector] Imágenes procesadas: 5
+[pod/kind-lpt-p2-r3-0-wlkzh/detector] Tiempo total: 0.181190 segundos
+[pod/kind-lpt-p2-r3-0-wlkzh/detector] Tiempo promedio por imagen: 0.035908 segundos
+[pod/kind-lpt-p2-r3-10-wmfnx/detector]   imagen_051.png: 0.063290 segundos
+[pod/kind-lpt-p2-r3-10-wmfnx/detector]   imagen_040.png: 0.025753 segundos
+[pod/kind-lpt-p2-r3-10-wmfnx/detector]   imagen_062.png: 0.028632 segundos
+[pod/kind-lpt-p2-r3-10-wmfnx/detector]   imagen_005.png: 0.024207 segundos
+[pod/kind-lpt-p2-r3-10-wmfnx/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t10.csv
+[pod/kind-lpt-p2-r3-10-wmfnx/detector] 
+[pod/kind-lpt-p2-r3-10-wmfnx/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-10-wmfnx/detector] Imágenes procesadas: 4
+[pod/kind-lpt-p2-r3-10-wmfnx/detector] Tiempo total: 0.143188 segundos
+[pod/kind-lpt-p2-r3-10-wmfnx/detector] Tiempo promedio por imagen: 0.035471 segundos
+[pod/kind-lpt-p2-r3-11-w42nx/detector]   imagen_035.png: 0.092839 segundos
+[pod/kind-lpt-p2-r3-11-w42nx/detector]   imagen_032.png: 0.028066 segundos
+[pod/kind-lpt-p2-r3-11-w42nx/detector]   imagen_030.png: 0.022237 segundos
+[pod/kind-lpt-p2-r3-11-w42nx/detector]   imagen_049.png: 0.020055 segundos
+[pod/kind-lpt-p2-r3-11-w42nx/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t11.csv
+[pod/kind-lpt-p2-r3-11-w42nx/detector] 
+[pod/kind-lpt-p2-r3-11-w42nx/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-11-w42nx/detector] Imágenes procesadas: 4
+[pod/kind-lpt-p2-r3-11-w42nx/detector] Tiempo total: 0.164461 segundos
+[pod/kind-lpt-p2-r3-11-w42nx/detector] Tiempo promedio por imagen: 0.040799 segundos
+[pod/kind-lpt-p2-r3-14-8cn5g/detector] Índice de tarea asignado: 14
+[pod/kind-lpt-p2-r3-14-8cn5g/detector]   imagen_003.png: 0.056578 segundos
+[pod/kind-lpt-p2-r3-14-8cn5g/detector]   imagen_048.png: 0.025222 segundos
+[pod/kind-lpt-p2-r3-14-8cn5g/detector]   imagen_037.png: 0.022416 segundos
+[pod/kind-lpt-p2-r3-14-8cn5g/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t14.csv
+[pod/kind-lpt-p2-r3-14-8cn5g/detector] 
+[pod/kind-lpt-p2-r3-14-8cn5g/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-14-8cn5g/detector] Imágenes procesadas: 3
+[pod/kind-lpt-p2-r3-14-8cn5g/detector] Tiempo total: 0.105951 segundos
+[pod/kind-lpt-p2-r3-14-8cn5g/detector] Tiempo promedio por imagen: 0.034739 segundos
+[pod/kind-lpt-p2-r3-2-96lnv/detector]   imagen_008.png: 0.025346 segundos
+[pod/kind-lpt-p2-r3-2-96lnv/detector]   imagen_018.png: 0.022957 segundos
+[pod/kind-lpt-p2-r3-2-96lnv/detector]   imagen_042.png: 0.023025 segundos
+[pod/kind-lpt-p2-r3-2-96lnv/detector]   imagen_025.png: 0.020073 segundos
+[pod/kind-lpt-p2-r3-2-96lnv/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t2.csv
+[pod/kind-lpt-p2-r3-2-96lnv/detector] 
+[pod/kind-lpt-p2-r3-2-96lnv/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-2-96lnv/detector] Imágenes procesadas: 5
+[pod/kind-lpt-p2-r3-2-96lnv/detector] Tiempo total: 0.169950 segundos
+[pod/kind-lpt-p2-r3-2-96lnv/detector] Tiempo promedio por imagen: 0.033615 segundos
+[pod/kind-lpt-p2-r3-7-r7hsb/detector]   imagen_043.png: 0.047714 segundos
+[pod/kind-lpt-p2-r3-7-r7hsb/detector]   imagen_064.png: 0.021427 segundos
+[pod/kind-lpt-p2-r3-7-r7hsb/detector]   imagen_054.png: 0.016860 segundos
+[pod/kind-lpt-p2-r3-7-r7hsb/detector]   imagen_057.png: 0.017027 segundos
+[pod/kind-lpt-p2-r3-7-r7hsb/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t7.csv
+[pod/kind-lpt-p2-r3-7-r7hsb/detector] 
+[pod/kind-lpt-p2-r3-7-r7hsb/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-7-r7hsb/detector] Imágenes procesadas: 4
+[pod/kind-lpt-p2-r3-7-r7hsb/detector] Tiempo total: 0.103898 segundos
+[pod/kind-lpt-p2-r3-7-r7hsb/detector] Tiempo promedio por imagen: 0.025757 segundos
+[pod/kind-lpt-p2-r3-3-rd56v/detector]   imagen_023.png: 0.068642 segundos
+[pod/kind-lpt-p2-r3-3-rd56v/detector]   imagen_012.png: 0.028435 segundos
+[pod/kind-lpt-p2-r3-3-rd56v/detector]   imagen_038.png: 0.024722 segundos
+[pod/kind-lpt-p2-r3-3-rd56v/detector]   imagen_029.png: 0.026818 segundos
+[pod/kind-lpt-p2-r3-3-rd56v/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t3.csv
+[pod/kind-lpt-p2-r3-3-rd56v/detector] 
+[pod/kind-lpt-p2-r3-3-rd56v/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-3-rd56v/detector] Imágenes procesadas: 4
+[pod/kind-lpt-p2-r3-3-rd56v/detector] Tiempo total: 0.149867 segundos
+[pod/kind-lpt-p2-r3-3-rd56v/detector] Tiempo promedio por imagen: 0.037154 segundos
+[pod/kind-lpt-p2-r3-4-8jm2b/detector]   imagen_059.png: 0.063394 segundos
+[pod/kind-lpt-p2-r3-4-8jm2b/detector]   imagen_024.png: 0.023466 segundos
+[pod/kind-lpt-p2-r3-4-8jm2b/detector]   imagen_014.png: 0.020044 segundos
+[pod/kind-lpt-p2-r3-4-8jm2b/detector]   imagen_045.png: 0.022777 segundos
+[pod/kind-lpt-p2-r3-4-8jm2b/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t4.csv
+[pod/kind-lpt-p2-r3-4-8jm2b/detector] 
+[pod/kind-lpt-p2-r3-4-8jm2b/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-4-8jm2b/detector] Imágenes procesadas: 4
+[pod/kind-lpt-p2-r3-4-8jm2b/detector] Tiempo total: 0.131247 segundos
+[pod/kind-lpt-p2-r3-4-8jm2b/detector] Tiempo promedio por imagen: 0.032420 segundos
+[pod/kind-lpt-p2-r3-5-xgrfj/detector]   imagen_055.png: 0.072245 segundos
+[pod/kind-lpt-p2-r3-5-xgrfj/detector]   imagen_044.png: 0.029363 segundos
+[pod/kind-lpt-p2-r3-5-xgrfj/detector]   imagen_022.png: 0.022618 segundos
+[pod/kind-lpt-p2-r3-5-xgrfj/detector]   imagen_009.png: 0.021524 segundos
+[pod/kind-lpt-p2-r3-5-xgrfj/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t5.csv
+[pod/kind-lpt-p2-r3-5-xgrfj/detector] 
+[pod/kind-lpt-p2-r3-5-xgrfj/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-5-xgrfj/detector] Imágenes procesadas: 4
+[pod/kind-lpt-p2-r3-5-xgrfj/detector] Tiempo total: 0.146896 segundos
+[pod/kind-lpt-p2-r3-5-xgrfj/detector] Tiempo promedio por imagen: 0.036438 segundos
+[pod/kind-lpt-p2-r3-8-sk2tc/detector]   imagen_031.png: 0.073001 segundos
+[pod/kind-lpt-p2-r3-8-sk2tc/detector]   imagen_004.png: 0.023892 segundos
+[pod/kind-lpt-p2-r3-8-sk2tc/detector]   imagen_034.png: 0.021419 segundos
+[pod/kind-lpt-p2-r3-8-sk2tc/detector]   imagen_013.png: 0.019588 segundos
+[pod/kind-lpt-p2-r3-8-sk2tc/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t8.csv
+[pod/kind-lpt-p2-r3-8-sk2tc/detector] 
+[pod/kind-lpt-p2-r3-8-sk2tc/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-8-sk2tc/detector] Imágenes procesadas: 4
+[pod/kind-lpt-p2-r3-8-sk2tc/detector] Tiempo total: 0.139127 segundos
+[pod/kind-lpt-p2-r3-8-sk2tc/detector] Tiempo promedio por imagen: 0.034475 segundos
+[pod/kind-lpt-p2-r3-13-bd58l/detector] Índice de tarea asignado: 13
+[pod/kind-lpt-p2-r3-13-bd58l/detector]   imagen_027.png: 0.076446 segundos
+[pod/kind-lpt-p2-r3-13-bd58l/detector]   imagen_052.png: 0.038197 segundos
+[pod/kind-lpt-p2-r3-13-bd58l/detector]   imagen_041.png: 0.026981 segundos
+[pod/kind-lpt-p2-r3-13-bd58l/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t13.csv
+[pod/kind-lpt-p2-r3-13-bd58l/detector] 
+[pod/kind-lpt-p2-r3-13-bd58l/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-13-bd58l/detector] Imágenes procesadas: 3
+[pod/kind-lpt-p2-r3-13-bd58l/detector] Tiempo total: 0.143467 segundos
+[pod/kind-lpt-p2-r3-13-bd58l/detector] Tiempo promedio por imagen: 0.047208 segundos
+[pod/kind-lpt-p2-r3-9-5hxv4/detector]   imagen_039.png: 0.047071 segundos
+[pod/kind-lpt-p2-r3-9-5hxv4/detector]   imagen_016.png: 0.023427 segundos
+[pod/kind-lpt-p2-r3-9-5hxv4/detector]   imagen_046.png: 0.017691 segundos
+[pod/kind-lpt-p2-r3-9-5hxv4/detector]   imagen_001.png: 0.019724 segundos
+[pod/kind-lpt-p2-r3-9-5hxv4/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t9.csv
+[pod/kind-lpt-p2-r3-9-5hxv4/detector] 
+[pod/kind-lpt-p2-r3-9-5hxv4/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-9-5hxv4/detector] Imágenes procesadas: 4
+[pod/kind-lpt-p2-r3-9-5hxv4/detector] Tiempo total: 0.109172 segundos
+[pod/kind-lpt-p2-r3-9-5hxv4/detector] Tiempo promedio por imagen: 0.026978 segundos
+[pod/kind-lpt-p2-r3-1-h7d48/detector]   imagen_056.png: 0.034467 segundos
+[pod/kind-lpt-p2-r3-1-h7d48/detector]   imagen_010.png: 0.030698 segundos
+[pod/kind-lpt-p2-r3-1-h7d48/detector]   imagen_026.png: 0.027457 segundos
+[pod/kind-lpt-p2-r3-1-h7d48/detector]   imagen_033.png: 0.028946 segundos
+[pod/kind-lpt-p2-r3-1-h7d48/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t1.csv
+[pod/kind-lpt-p2-r3-1-h7d48/detector] 
+[pod/kind-lpt-p2-r3-1-h7d48/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-1-h7d48/detector] Imágenes procesadas: 5
+[pod/kind-lpt-p2-r3-1-h7d48/detector] Tiempo total: 0.257407 segundos
+[pod/kind-lpt-p2-r3-1-h7d48/detector] Tiempo promedio por imagen: 0.042671 segundos
+[pod/kind-lpt-p2-r3-12-pxjpt/detector]   imagen_019.png: 0.060514 segundos
+[pod/kind-lpt-p2-r3-12-pxjpt/detector]   imagen_020.png: 0.022622 segundos
+[pod/kind-lpt-p2-r3-12-pxjpt/detector]   imagen_006.png: 0.016672 segundos
+[pod/kind-lpt-p2-r3-12-pxjpt/detector]   imagen_061.png: 0.015389 segundos
+[pod/kind-lpt-p2-r3-12-pxjpt/detector] CSV de tarea guardado en: /data/resultados/mediciones_lpt_p2_t12.csv
+[pod/kind-lpt-p2-r3-12-pxjpt/detector] 
+[pod/kind-lpt-p2-r3-12-pxjpt/detector] ===== RESUMEN =====
+[pod/kind-lpt-p2-r3-12-pxjpt/detector] Imágenes procesadas: 4
+[pod/kind-lpt-p2-r3-12-pxjpt/detector] Tiempo total: 0.135967 segundos
+[pod/kind-lpt-p2-r3-12-pxjpt/detector] Tiempo promedio por imagen: 0.028799 segundos

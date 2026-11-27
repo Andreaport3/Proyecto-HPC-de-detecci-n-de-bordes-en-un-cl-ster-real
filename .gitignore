@@ -1,0 +1,17 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Archivos de salida generados
+salida/
+salida_docker/
+entrada/
+
+# Archivos temporales
+*.log
+.DS_Store

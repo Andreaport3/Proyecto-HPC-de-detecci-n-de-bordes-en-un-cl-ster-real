@@ -1,0 +1,6 @@
+=== CONTROL PLANE ===
+docker.io/library/deteccion-bordes              v1                   df46c617a3746       196MB
+=== WORKER 1 ===
+docker.io/library/deteccion-bordes              v1                   df46c617a3746       196MB
+=== WORKER 2 ===
+docker.io/library/deteccion-bordes              v1                   df46c617a3746       196MB

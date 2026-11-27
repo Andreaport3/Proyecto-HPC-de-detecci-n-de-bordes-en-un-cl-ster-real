@@ -1,0 +1,66 @@
+Name:               deteccion-block-p2
+Namespace:          default
+Selector:           batch.kubernetes.io/controller-uid=d146a86f-02ef-4a0b-b5ac-13882d071325
+Labels:             app=deteccion-bordes
+                    batch.kubernetes.io/controller-uid=d146a86f-02ef-4a0b-b5ac-13882d071325
+                    batch.kubernetes.io/job-name=deteccion-block-p2
+                    controller-uid=d146a86f-02ef-4a0b-b5ac-13882d071325
+                    job-name=deteccion-block-p2
+Annotations:        <none>
+Parallelism:        2
+Completions:        16
+Completion Mode:    Indexed
+Suspend:            false
+Backoff Limit:      1
+Start Time:         Fri, 27 Nov 2026 13:14:41 -0600
+Completed At:       Fri, 27 Nov 2026 13:15:56 -0600
+Duration:           75s
+Pods Statuses:      0 Active (0 Ready) / 16 Succeeded / 0 Failed
+Completed Indexes:  0-15
+Pod Template:
+  Labels:  app=deteccion-bordes
+           batch.kubernetes.io/controller-uid=d146a86f-02ef-4a0b-b5ac-13882d071325
+           batch.kubernetes.io/job-name=deteccion-block-p2
+           controller-uid=d146a86f-02ef-4a0b-b5ac-13882d071325
+           job-name=deteccion-block-p2
+  Containers:
+   detector:
+    Image:      deteccion-bordes:v3
+    Port:       <none>
+    Host Port:  <none>
+    Command:
+      python
+      /app/src/detectar_bordes.py
+    Args:
+      --planificador
+      block
+      --paralelismo
+      1
+    Environment:
+      ENTRADA:     /app/dataset/imagenes
+      SALIDA:      /data/salida
+      RESULTADOS:  /data/resultados
+    Mounts:
+      /data from datos-salida (rw)
+  Volumes:
+   datos-salida:
+    Type:                       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:                     
+    SizeLimit:                  <unset>
+  Topology Spread Constraints:  kubernetes.io/hostname:ScheduleAnyway when max skew 1 is exceeded for selector app=deteccion-bordes
+  Node-Selectors:               <none>
+  Tolerations:                  <none>
+Events:
+  Type    Reason            Age                   From            Message
+  ----    ------            ----                  ----            -------
+  Normal  SuccessfulCreate  4m16s                 job-controller  Created pod: deteccion-block-p2-0-8pbjc
+  Normal  SuccessfulCreate  4m16s                 job-controller  Created pod: deteccion-block-p2-1-fvsm8
+  Normal  SuccessfulCreate  4m7s                  job-controller  Created pod: deteccion-block-p2-2-9r75k
+  Normal  SuccessfulCreate  4m3s                  job-controller  Created pod: deteccion-block-p2-3-xzknp
+  Normal  SuccessfulCreate  3m57s                 job-controller  Created pod: deteccion-block-p2-4-gqswz
+  Normal  SuccessfulCreate  3m52s                 job-controller  Created pod: deteccion-block-p2-5-sbrgz
+  Normal  SuccessfulCreate  3m49s                 job-controller  Created pod: deteccion-block-p2-6-4hzmc
+  Normal  SuccessfulCreate  3m43s                 job-controller  Created pod: deteccion-block-p2-7-8zhwg
+  Normal  SuccessfulCreate  3m40s                 job-controller  Created pod: deteccion-block-p2-8-vvv6s
+  Normal  SuccessfulCreate  3m8s (x7 over 3m34s)  job-controller  (combined from similar events): Created pod: deteccion-block-p2-15-mthvz
+  Normal  Completed         3m1s                  job-controller  Job completed

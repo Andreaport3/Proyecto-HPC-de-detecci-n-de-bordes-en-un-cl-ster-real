@@ -1,0 +1,5 @@
+salida/
+resultados/
+__pycache__/
+*.pyc
+.git/

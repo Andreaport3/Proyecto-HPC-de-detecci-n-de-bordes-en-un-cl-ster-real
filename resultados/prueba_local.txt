@@ -1,0 +1,15 @@
+Procesada: imagen_01.png | 0.014047 segundos
+Procesada: imagen_02.png | 0.005344 segundos
+Procesada: imagen_03.png | 0.005355 segundos
+Procesada: imagen_04.png | 0.005185 segundos
+Procesada: imagen_05.png | 0.005152 segundos
+Procesada: imagen_06.png | 0.005168 segundos
+Procesada: imagen_07.png | 0.005154 segundos
+Procesada: imagen_08.png | 0.005138 segundos
+Procesada: imagen_09.png | 0.005124 segundos
+Procesada: imagen_10.png | 0.005120 segundos
+
+===== RESULTADOS =====
+Imágenes procesadas: 10
+Tiempo total: 0.060787 segundos
+Tiempo promedio: 0.006079 segundos

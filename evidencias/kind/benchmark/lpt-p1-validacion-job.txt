@@ -1,0 +1,67 @@
+Name:               kind-lpt-p1-validacion
+Namespace:          default
+Selector:           batch.kubernetes.io/controller-uid=70f604a3-9904-4d03-a8be-61e8db4dc548
+Labels:             app=deteccion-bordes
+                    batch.kubernetes.io/controller-uid=70f604a3-9904-4d03-a8be-61e8db4dc548
+                    batch.kubernetes.io/job-name=kind-lpt-p1-validacion
+                    controller-uid=70f604a3-9904-4d03-a8be-61e8db4dc548
+                    job-name=kind-lpt-p1-validacion
+Annotations:        <none>
+Parallelism:        1
+Completions:        16
+Completion Mode:    Indexed
+Suspend:            false
+Backoff Limit:      1
+Start Time:         Fri, 27 Nov 2026 14:23:45 -0600
+Completed At:       Fri, 27 Nov 2026 14:25:26 -0600
+Duration:           101s
+Pods Statuses:      0 Active (0 Ready) / 16 Succeeded / 0 Failed
+Completed Indexes:  0-15
+Pod Template:
+  Labels:  app=deteccion-bordes
+           batch.kubernetes.io/controller-uid=70f604a3-9904-4d03-a8be-61e8db4dc548
+           batch.kubernetes.io/job-name=kind-lpt-p1-validacion
+           controller-uid=70f604a3-9904-4d03-a8be-61e8db4dc548
+           job-name=kind-lpt-p1-validacion
+  Containers:
+   detector:
+    Image:      deteccion-bordes:v3
+    Port:       <none>
+    Host Port:  <none>
+    Command:
+      python
+      /app/src/detectar_bordes.py
+    Args:
+      --planificador
+      lpt
+      --paralelismo
+      1
+    Environment:
+      ENTRADA:     /app/dataset/imagenes
+      SALIDA:      /data/salida
+      RESULTADOS:  /data/resultados
+    Mounts:
+      /data from datos-salida (rw)
+  Volumes:
+   datos-salida:
+    Type:                       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:                     
+    SizeLimit:                  <unset>
+  Topology Spread Constraints:  kubernetes.io/hostname:ScheduleAnyway when max skew 1 is exceeded for selector app=deteccion-bordes
+  Node-Selectors:               <none>
+  Tolerations:                  <none>
+Events:
+  Type     Reason            Age                 From            Message
+  ----     ------            ----                ----            -------
+  Warning  FailedCreate      2m58s               job-controller  Error creating: Unauthorized
+  Normal   SuccessfulCreate  2m56s               job-controller  Created pod: kind-lpt-p1-validacion-0-cs554
+  Normal   SuccessfulCreate  2m49s               job-controller  Created pod: kind-lpt-p1-validacion-1-fn285
+  Normal   SuccessfulCreate  2m42s               job-controller  Created pod: kind-lpt-p1-validacion-2-x8l67
+  Normal   SuccessfulCreate  2m37s               job-controller  Created pod: kind-lpt-p1-validacion-3-5tckq
+  Normal   SuccessfulCreate  2m31s               job-controller  Created pod: kind-lpt-p1-validacion-4-dqh5g
+  Normal   SuccessfulCreate  2m23s               job-controller  Created pod: kind-lpt-p1-validacion-5-shsqn
+  Normal   SuccessfulCreate  2m17s               job-controller  Created pod: kind-lpt-p1-validacion-6-jgxkh
+  Normal   SuccessfulCreate  2m12s               job-controller  Created pod: kind-lpt-p1-validacion-7-d6dsk
+  Normal   SuccessfulCreate  2m5s                job-controller  Created pod: kind-lpt-p1-validacion-8-d2j9m
+  Normal   SuccessfulCreate  82s (x7 over 119s)  job-controller  (combined from similar events): Created pod: kind-lpt-p1-validacion-15-djhff
+  Normal   Completed         77s                 job-controller  Job completed
