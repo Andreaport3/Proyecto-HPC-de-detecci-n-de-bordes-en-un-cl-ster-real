@@ -1,0 +1,48 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: deteccion-block-p2
+  namespace: default
+spec:
+  completionMode: Indexed
+  completions: 16
+  parallelism: 2
+  backoffLimit: 1
+  template:
+    metadata:
+      labels:
+        app: deteccion-bordes
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: detector
+          image: deteccion-bordes:v3
+          imagePullPolicy: IfNotPresent
+          command: ["python", "/app/src/detectar_bordes.py"]
+          args:
+            - "--planificador"
+            - "block"
+            - "--paralelismo"
+            - "1"
+          env:
+            - name: ENTRADA
+              value: "/app/dataset/imagenes"
+            - name: SALIDA
+              value: "/data/salida"
+            - name: RESULTADOS
+              value: "/data/resultados"
+          volumeMounts:
+            - name: datos-salida
+              mountPath: /data
+      volumes:
+        - name: datos-salida
+          hostPath:
+            path: /mnt/deteccion-bordes
+            type: Directory
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector:
+            matchLabels:
+              app: deteccion-bordes
