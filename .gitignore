@@ -7,10 +7,10 @@ __pycache__/
 *.py[cod]
 *.pyo
 
-# Archivos de salida generados
-salida/
-salida_docker/
-entrada/
+# Archivos de salida generados en la raíz
+/salida/
+/salida_docker/
+/entrada/
 
 # Archivos temporales
 *.log
