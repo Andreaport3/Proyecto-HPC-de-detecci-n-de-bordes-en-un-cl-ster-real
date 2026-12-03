@@ -1,24 +1,26 @@
-
 import subprocess
 import csv
 import re
 import time
 import os
+import sys
 
 PLANIFICADORES = ["block", "lpt"]
 PARALELISMOS = [1, 2, 4, 8]
 REPETICIONES = 3
 
 RESULTADOS = "resultados"
-ARCHIVO_CSV = os.path.join(RESULTADOS, "tiempos.csv")
+ARCHIVO_CSV = os.path.join(RESULTADOS, "tiempos-aws.csv")
 
 os.makedirs(RESULTADOS, exist_ok=True)
 
 resultados = []
 
 print("\n====================================")
-print(" BENCHMARK DE DETECCIÓN DE BORDES")
+print(" BENCHMARK HPC - AWS")
 print("====================================")
+print("Python utilizado:", sys.executable)
+print("Version:", sys.version.split()[0])
 
 for planificador in PLANIFICADORES:
     for paralelismo in PARALELISMOS:
@@ -27,14 +29,14 @@ for planificador in PLANIFICADORES:
             print(
                 f"\nPlanificador: {planificador} | "
                 f"Procesos: {paralelismo} | "
-                f"Repetición: {repeticion}/{REPETICIONES}"
+                f"Repeticion: {repeticion}/{REPETICIONES}"
             )
 
             inicio = time.perf_counter()
 
             proceso = subprocess.run(
                 [
-                    "python3",
+                    sys.executable,
                     "src/detectar_bordes.py",
                     "--planificador", planificador,
                     "--paralelismo", str(paralelismo)
@@ -46,7 +48,7 @@ for planificador in PLANIFICADORES:
             tiempo_ejecucion = time.perf_counter() - inicio
 
             if proceso.returncode != 0:
-                print("ERROR durante la ejecución:")
+                print("ERROR durante la ejecucion:")
                 print(proceso.stderr)
                 raise SystemExit("Benchmark detenido.")
 
@@ -57,7 +59,7 @@ for planificador in PLANIFICADORES:
 
             if not coincidencia:
                 print(proceso.stdout)
-                raise SystemExit("No se encontró el tiempo total.")
+                raise SystemExit("No se encontro el tiempo total.")
 
             tiempo_programa = float(coincidencia.group(1))
 
@@ -70,8 +72,10 @@ for planificador in PLANIFICADORES:
             })
 
             print(f"Tiempo del programa: {tiempo_programa:.6f} segundos")
+            print(f"Tiempo externo: {tiempo_ejecucion:.6f} segundos")
 
 with open(ARCHIVO_CSV, "w", newline="", encoding="utf-8") as archivo:
+
     campos = [
         "planificador",
         "paralelismo",
@@ -87,5 +91,5 @@ with open(ARCHIVO_CSV, "w", newline="", encoding="utf-8") as archivo:
 print("\n====================================")
 print(" BENCHMARK FINALIZADO")
 print("====================================")
-print(f"Total de ejecuciones: {len(resultados)}")
-print(f"Archivo guardado: {ARCHIVO_CSV}")
+print("Total de ejecuciones:", len(resultados))
+print("Archivo guardado:", ARCHIVO_CSV)
