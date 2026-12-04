@@ -1,0 +1,2 @@
+NAME                   STATUS     COMPLETIONS   DURATION   AGE     CONTAINERS   IMAGES                SELECTOR
+deteccion-bordes-aws   Complete   16/16         89s        2m43s   detector     deteccion-bordes:v3   batch.kubernetes.io/controller-uid=17d232a3-8707-4e41-80d1-dcf1680baefa

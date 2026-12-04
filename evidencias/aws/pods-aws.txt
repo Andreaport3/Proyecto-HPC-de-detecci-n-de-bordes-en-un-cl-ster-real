@@ -1,0 +1,10 @@
+NAMESPACE            NAME                                                     READY   STATUS    RESTARTS   AGE
+kube-system          coredns-66bc5c9577-ggf8g                                 1/1     Running   0          4m14s
+kube-system          coredns-66bc5c9577-hdk5s                                 1/1     Running   0          4m14s
+kube-system          etcd-deteccion-bordes-control-plane                      1/1     Running   0          4m22s
+kube-system          kindnet-gtg6v                                            1/1     Running   0          4m15s
+kube-system          kube-apiserver-deteccion-bordes-control-plane            1/1     Running   0          4m22s
+kube-system          kube-controller-manager-deteccion-bordes-control-plane   1/1     Running   0          4m22s
+kube-system          kube-proxy-g8fk9                                         1/1     Running   0          4m15s
+kube-system          kube-scheduler-deteccion-bordes-control-plane            1/1     Running   0          4m22s
+local-path-storage   local-path-provisioner-7b8c8ddbd6-k247p                  1/1     Running   0          4m13s

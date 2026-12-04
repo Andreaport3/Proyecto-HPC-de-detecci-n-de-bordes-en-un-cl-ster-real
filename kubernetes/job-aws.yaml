@@ -1,0 +1,50 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: deteccion-bordes-aws
+  namespace: default
+spec:
+  completionMode: Indexed
+  completions: 16
+  parallelism: 1
+  backoffLimit: 1
+  template:
+    metadata:
+      labels:
+        app: deteccion-bordes-aws
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: detector
+          image: deteccion-bordes:v3
+          imagePullPolicy: IfNotPresent
+          command:
+            - python
+            - /app/src/detectar_bordes.py
+          args:
+            - "--planificador"
+            - "block"
+            - "--paralelismo"
+            - "1"
+          env:
+            - name: ENTRADA
+              value: "/app/dataset/imagenes"
+            - name: SALIDA
+              value: "/data/salida"
+            - name: RESULTADOS
+              value: "/data/resultados"
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "100m"
+            limits:
+              memory: "384Mi"
+              cpu: "1"
+          volumeMounts:
+            - name: datos-compartidos
+              mountPath: /data
+      volumes:
+        - name: datos-compartidos
+          hostPath:
+            path: /mnt/deteccion-bordes
+            type: Directory

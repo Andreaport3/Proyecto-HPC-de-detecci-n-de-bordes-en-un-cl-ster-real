@@ -1,0 +1,71 @@
+Name:               deteccion-bordes-aws
+Namespace:          default
+Selector:           batch.kubernetes.io/controller-uid=17d232a3-8707-4e41-80d1-dcf1680baefa
+Labels:             app=deteccion-bordes-aws
+                    batch.kubernetes.io/controller-uid=17d232a3-8707-4e41-80d1-dcf1680baefa
+                    batch.kubernetes.io/job-name=deteccion-bordes-aws
+                    controller-uid=17d232a3-8707-4e41-80d1-dcf1680baefa
+                    job-name=deteccion-bordes-aws
+Annotations:        <none>
+Parallelism:        1
+Completions:        16
+Completion Mode:    Indexed
+Suspend:            false
+Backoff Limit:      1
+Start Time:         Fri, 04 Dec 2026 01:19:46 +0000
+Completed At:       Fri, 04 Dec 2026 01:21:15 +0000
+Duration:           89s
+Pods Statuses:      0 Active (0 Ready) / 16 Succeeded / 0 Failed
+Completed Indexes:  0-15
+Pod Template:
+  Labels:  app=deteccion-bordes-aws
+           batch.kubernetes.io/controller-uid=17d232a3-8707-4e41-80d1-dcf1680baefa
+           batch.kubernetes.io/job-name=deteccion-bordes-aws
+           controller-uid=17d232a3-8707-4e41-80d1-dcf1680baefa
+           job-name=deteccion-bordes-aws
+  Containers:
+   detector:
+    Image:      deteccion-bordes:v3
+    Port:       <none>
+    Host Port:  <none>
+    Command:
+      python
+      /app/src/detectar_bordes.py
+    Args:
+      --planificador
+      block
+      --paralelismo
+      1
+    Limits:
+      cpu:     1
+      memory:  384Mi
+    Requests:
+      cpu:     100m
+      memory:  128Mi
+    Environment:
+      ENTRADA:     /app/dataset/imagenes
+      SALIDA:      /data/salida
+      RESULTADOS:  /data/resultados
+    Mounts:
+      /data from datos-compartidos (rw)
+  Volumes:
+   datos-compartidos:
+    Type:          HostPath (bare host directory volume)
+    Path:          /mnt/deteccion-bordes
+    HostPathType:  Directory
+  Node-Selectors:  <none>
+  Tolerations:     <none>
+Events:
+  Type    Reason            Age                 From            Message
+  ----    ------            ----                ----            -------
+  Normal  SuccessfulCreate  2m46s               job-controller  Created pod: deteccion-bordes-aws-0-2cds8
+  Normal  SuccessfulCreate  2m32s               job-controller  Created pod: deteccion-bordes-aws-1-lnl5h
+  Normal  SuccessfulCreate  2m25s               job-controller  Created pod: deteccion-bordes-aws-2-rdnjd
+  Normal  SuccessfulCreate  2m20s               job-controller  Created pod: deteccion-bordes-aws-3-ccq45
+  Normal  SuccessfulCreate  2m15s               job-controller  Created pod: deteccion-bordes-aws-4-bnrfv
+  Normal  SuccessfulCreate  2m10s               job-controller  Created pod: deteccion-bordes-aws-5-dkr27
+  Normal  SuccessfulCreate  2m6s                job-controller  Created pod: deteccion-bordes-aws-6-zfpf9
+  Normal  SuccessfulCreate  2m2s                job-controller  Created pod: deteccion-bordes-aws-7-2qhwr
+  Normal  SuccessfulCreate  118s                job-controller  Created pod: deteccion-bordes-aws-8-7vrwk
+  Normal  SuccessfulCreate  81s (x7 over 114s)  job-controller  (combined from similar events): Created pod: deteccion-bordes-aws-15-bplqf
+  Normal  Completed         77s                 job-controller  Job completed

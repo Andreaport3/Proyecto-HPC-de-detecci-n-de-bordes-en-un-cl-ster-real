@@ -1,0 +1,16 @@
+datos-compartidos/resultados/mediciones_block_p1_t7.csv
+datos-compartidos/resultados/mediciones_block_p1_t6.csv
+datos-compartidos/resultados/mediciones_block_p1_t2.csv
+datos-compartidos/resultados/mediciones_block_p1_t4.csv
+datos-compartidos/resultados/mediciones_block_p1_t12.csv
+datos-compartidos/resultados/mediciones_block_p1_t10.csv
+datos-compartidos/resultados/mediciones_block_p1_t8.csv
+datos-compartidos/resultados/mediciones_block_p1_t14.csv
+datos-compartidos/resultados/mediciones_block_p1_t9.csv
+datos-compartidos/resultados/mediciones_block_p1_t1.csv
+datos-compartidos/resultados/mediciones_block_p1_t5.csv
+datos-compartidos/resultados/mediciones_block_p1_t15.csv
+datos-compartidos/resultados/mediciones_block_p1_t3.csv
+datos-compartidos/resultados/mediciones_block_p1_t11.csv
+datos-compartidos/resultados/mediciones_block_p1_t0.csv
+datos-compartidos/resultados/mediciones_block_p1_t13.csv

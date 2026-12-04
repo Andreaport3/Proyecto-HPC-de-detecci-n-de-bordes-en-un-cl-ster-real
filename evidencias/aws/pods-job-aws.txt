@@ -1,0 +1,17 @@
+NAME                            READY   STATUS      RESTARTS   AGE     IP            NODE                             NOMINATED NODE   READINESS GATES
+deteccion-bordes-aws-0-2cds8    0/1     Completed   0          2m44s   10.244.0.5    deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-1-lnl5h    0/1     Completed   0          2m30s   10.244.0.6    deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-10-nwr9c   0/1     Completed   0          104s    10.244.0.15   deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-11-84swg   0/1     Completed   0          99s     10.244.0.16   deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-12-nktw6   0/1     Completed   0          94s     10.244.0.17   deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-13-mgfbz   0/1     Completed   0          90s     10.244.0.18   deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-14-vkg78   0/1     Completed   0          84s     10.244.0.19   deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-15-bplqf   0/1     Completed   0          79s     10.244.0.20   deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-2-rdnjd    0/1     Completed   0          2m23s   10.244.0.7    deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-3-ccq45    0/1     Completed   0          2m18s   10.244.0.8    deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-4-bnrfv    0/1     Completed   0          2m13s   10.244.0.9    deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-5-dkr27    0/1     Completed   0          2m8s    10.244.0.10   deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-6-zfpf9    0/1     Completed   0          2m4s    10.244.0.11   deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-7-2qhwr    0/1     Completed   0          2m      10.244.0.12   deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-8-7vrwk    0/1     Completed   0          116s    10.244.0.13   deteccion-bordes-control-plane   <none>           <none>
+deteccion-bordes-aws-9-kwjxl    0/1     Completed   0          112s    10.244.0.14   deteccion-bordes-control-plane   <none>           <none>
